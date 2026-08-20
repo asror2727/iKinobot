@@ -67,7 +67,7 @@ bot.action('req_movie', (ctx) => {
   if (!vipUsers.has(ctx.from.id.toString())) {
     return ctx.reply('⚠️ Kino buyurtma qilish uchun sizda VIP obuna bo\'lishi kerak!');
   }
-  ctx.reply('✍️ Buyurtma qilmoqchi bo\'lgan kino nomini yozib yuboring (Adminlar tez orada ko'rib chiqishadi):');
+  ctx.reply('✍️ Buyurtma qilmoqchi bo\'lgan kino nomini yozib yuboring (Adminlar tez orada ko'rib chiqishadi):");
 });
 
 // ---------------- 3. INLINE SEARCH (NOM & TOP KINO) ----------------
