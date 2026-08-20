@@ -1,0 +1,32 @@
+[
+  {
+    "id": "410",
+    "title": "Terminator Genesis",
+    "year": "2015",
+    "genre": "Fantastik",
+    "language": "O'zbek",
+    "quality": "1080P",
+    "rating": "6.3/10",
+    "downloads": 368,
+    "photo_url": "https://picsum.photos/300/400",
+    "description": "Skynet va insoniyat o'rtasidagi urush...",
+    "parts": [
+      { "part": 1, "file_id": "BAACAgIAAxkBAAE..." }
+    ]
+  },
+  {
+    "id": "451",
+    "title": "Og'rilar izidan",
+    "year": "2025",
+    "genre": "Drama",
+    "language": "O'zbek",
+    "quality": "1080P",
+    "rating": "6.3/10",
+    "downloads": 460,
+    "photo_url": "https://picsum.photos/300/400",
+    "description": "Katta taxallus ovga qaytadi. Bu safar uning maqsadi Yevropada...",
+    "parts": [
+      { "part": 1, "file_id": "BAACAgIAAxkBAAE..." }
+    ]
+  }
+]
